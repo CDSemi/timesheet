@@ -3783,6 +3783,10 @@ Theo [CHECKPOINT](../templates/CHECKPOINT.vi.md). Cập nhật 2026-10-05 UTC.
   `check_recovery.py` và `validate_orchestration.py` đều exit 0.
 - **GOV-DIRECT2-COMMIT** (committer) đã được giao, chạy một mình. Sau khi nó xong, board trở lại
   `software_ready`.
+- **GOV-DIRECT2-COMMIT xong.** Commit 5c47e6dcf18cf22f97b8e5133c7216bccd0210cd trên main, đã push
+  theo kiểu fast-forward từ 23e653e. 16 đường dẫn; mọi bước kiểm tra đều exit 0 (193 probe).
+- **Board ở trạng thái `software_ready`**, `next_task_id` là null. Tiếp theo: chủ dự án đưa app
+  lên NAS và yêu cầu các thay đổi.
 
 ## Cập nhật 2026-10-14: vòng thay đổi UI lần 2 theo yêu cầu chủ dự án (WP5-UX2)
 

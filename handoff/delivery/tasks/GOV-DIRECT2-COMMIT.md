@@ -57,3 +57,8 @@ Return at most 60 words, beginning 'Self-reported model: ...', with the full com
 staged count and the check exit codes.
 
 ## Results
+
+- HEAD before 23e653e24e42e2c9f49a40c6d3b278e509c9cf2b; after 5c47e6dcf18cf22f97b8e5133c7216bccd0210cd.
+- Pushed to origin main (fast-forward); remote SHA equals HEAD.
+- Staged 16 paths; nothing masked or unstaged. All checks exit 0 (193 probes). Details in
+  evidence/GOV-DIRECT2-COMMIT/checks.txt.

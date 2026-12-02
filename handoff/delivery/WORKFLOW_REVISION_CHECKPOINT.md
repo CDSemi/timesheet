@@ -3692,6 +3692,10 @@ Based on [CHECKPOINT](../templates/CHECKPOINT.md). Updated 2026-10-05 UTC.
   `check_recovery.py` and `validate_orchestration.py` both exited 0.
 - **GOV-DIRECT2-COMMIT** (committer) is dispatched alone. After it, the board returns to
   `software_ready`.
+- **GOV-DIRECT2-COMMIT done.** Commit 5c47e6dcf18cf22f97b8e5133c7216bccd0210cd on main, pushed
+  as a fast-forward from 23e653e. 16 paths; every check exited 0 (193 probes).
+- **The board is `software_ready`** with `next_task_id` null. Next: the owner puts the app on
+  the NAS and asks for changes.
 
 ## Update 2026-10-14: owner-requested UI change round 2 (WP5-UX2)
 
